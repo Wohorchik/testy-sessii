@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1f3b57">
+<title>Тесты сессии: зубрим</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📝</text></svg>">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top"><a href="#/" class="logo">📝 Тесты сессии<span id="tname"></span></a><a href="#/" class="switch" id="back" hidden>Все тесты</a></header>
+<main id="app"></main>
+<script src="tests.js"></script>
+<script src="theory.js"></script>
+<script src="tickets.js"></script>
+<script src="exam-view.js"></script>
+<script src="app.js"></script>
+<script>(function(){var y=scrollY,t=document.querySelector(".top");addEventListener("scroll",function(){var n=scrollY;if(Math.abs(n-y)<6)return;t.classList.toggle("up",n>y&&n>60);y=n},{passive:true})})();</script>
+</body>
+</html>
